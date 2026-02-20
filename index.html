@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Ukraine - Наші таланти</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Google <span class="ukraine">Ukraine</span></h1>
+            </div>
+            <nav class="nav">
+                <a href="#about" class="nav-link">Про нас</a>
+                <a href="#team" class="nav-link">Команда</a>
+                <a href="#culture" class="nav-link">Культура</a>
+            </nav>
+            <button id="burgerBtn" class="burger" aria-label="Відкрити меню" aria-expanded="false" aria-controls="mobileNav">
+                <img src="https://unpkg.com/feather-icons/dist/icons/menu.svg" alt="меню" class="burger-img" />
+                <img src="https://unpkg.com/feather-icons/dist/icons/x.svg" alt="закрити" class="close-img" />
+            </button>
+            <nav id="mobileNav" class="mobile-nav" aria-hidden="true">
+                <div class="menu-list">
+                    <a href="#about" class="mobile-link">Про нас</a>
+                    <a href="#team" class="mobile-link">Команда</a>
+                    <a href="#culture" class="mobile-link">Культура</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">        
+        <div class="hero-slider">
+            <div class="slider-track">
+                <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=600&fit=crop');"></div>
+                <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1200&h=600&fit=crop');"></div>
+            <div class="slide" style="background-image: url('img/image4.jpg');"></div>
+         
+            </div>
+            <div class="slider-overlay"></div>
+        </div>        <div class="hero-content">
+            <h2>Інновація без кордонів</h2>
+            <p>Ми – команда талановитих розробників, дизайнерів та лідерів з України, які змінюють світ технологій</p>
+            <button class="cta-button">Приєднайтеся до нас</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2>Про Google Ukraine</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">🌍</div>
+                    <h3>Глобальний вплив</h3>
+                    <p>Ми розробляємо рішення для мільярдів користувачів по всьому світу</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">🚀</div>
+                    <h3>Інновації</h3>
+                    <p>Новітні технології та AI допомагають нам створювати майбутнє</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">👥</div>
+                    <h3>Різноманітність</h3>
+                    <p>Ми цінуємо різні точки зору та підходи від нашої команди</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">💡</div>
+                    <h3>Креативність</h3>
+                    <p>Кожен член команди має можливість розвивати свої творчі ідеї</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team" id="team">
+        <div class="container">
+            <h2>Наша команда</h2>
+            <div class="team-grid">
+                <!-- Team Member 1 -->
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="img/2image.jpg" alt="Аліса" class="team-photo">
+                    </div>
+                    <h3 class="team-name">Аліса Романенко</h3>
+                    <p class="position">Senior Frontend Developer</p>
+                    <p class="bio">Опанована React і TypeScript. Має 7 років досвіду у побудові висконавантажних веб-застосунків.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">GitHub</a>
+                    </div>
+                </div>
+
+                <!-- Team Member 2 -->
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="img/1image.jpg" alt="Максим" class="team-photo">
+                    </div>
+                    <h3 class="team-name">Максим Кравчук</h3>
+                    <p class="position">Backend Engineer</p>
+                    <p class="bio">Опанований розробкам на Go і Python. Високоровневий архітектор на подорожі до tech lead.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">GitHub</a>
+                    </div>
+                </div>
+
+                <!-- Team Member 3 -->
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="img/3image.jpg" alt="Софія" class="team-photo">
+                    </div>
+                    <h3 class="team-name">Софія Шевченко</h3>
+                    <p class="position">Product Designer</p>
+                    <p class="bio">Творить гарні і інтуїтивні інтерфейси. Винагороджена національними та міжнародними нагородами.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stat-card">
+                <div class="stat-number">500+</div>
+                <div class="stat-label">Талановитих фахівців</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">15+</div>
+                <div class="stat-label">Років присутності в Україні</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Проектів на рік</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Задоволення команди</div>
+            </div>
+        </div>
+    </section>
+    <!-- Culture Section -->
+    <section class="culture" id="culture">
+        <div class="container">
+            <h2>Культура компанії</h2>
+            <div class="culture-grid">
+                <div class="culture-item">
+                    <h3>🎓 Безперервна освіта</h3>
+                    <p>Ми інвестуємо в розвиток наших працівників через курси, вебінари та конференції</p>
+                </div>
+                <div class="culture-item">
+                    <h3>⚖️ Баланс роботи і життя</h3>
+                    <p>Гнучкий графік роботи, дистанційне робочі дні та щедрі відпустки</p>
+                </div>
+                <div class="culture-item">
+                    <h3>🏥 Здоров'я команди</h3>
+                    <p>Повне медичне страхування, тренажерний зал та психологічна підтримка</p>
+                </div>
+                <div class="culture-item">
+                    <h3>🌱 Екологічна відповідальність</h3>
+                    <p>Ми прагнемо до вуглецевої нейтральності та підтримуємо зелені проекти</p>
+                </div>
+                <div class="culture-item">
+                    <h3>🤝 Розмаїтість і включеність</h3>
+                    <p>Ми святкуємо різноманітність та створюємо включаюче робоче середовище</p>
+                </div>
+                <div class="culture-item">
+                    <h3>🎯 Кар'єрний ріст</h3>
+                    <p>Чіткі траєкторії розвитку та можливості для просування в межах компанії</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Google Ukraine. Усі права захищені.</p>
+            <div class="footer-links">
+                <a href="#">Конфіденційність</a>
+                <a href="#">Умови користування</a>
+                <a href="#">Куки</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
